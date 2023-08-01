@@ -52,7 +52,8 @@
         stateShr.setText(s5);
         cityShr.setText(s6);
 ################################################
- @GET("apiForOTP")
+
+   @GET("apiForOTP")
     @Headers({"Accept: application/json","Content-Type: application/json"})
     Call<ValidationResponse> ValidOtp(@Query("mobile") String mobile);
 
