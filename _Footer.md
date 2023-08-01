@@ -55,6 +55,7 @@
 
    @GET("apiForOTP")
     @Headers({"Accept: application/json","Content-Type: application/json"})
+
     Call<ValidationResponse> ValidOtp(@Query("mobile") String mobile);
 
     @POST("signup")
